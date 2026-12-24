@@ -42,7 +42,7 @@ while true; do
     fi
     
     echo "タスクを処理しています..."
-    gemini -y -m gemini-2.5-flash -p "@GEMINI.md に従い @tasks.tsv を完成に導いてください。"
+    gemini -y -m gemini-flash-latest -p "@GEMINI.md に従い @tasks.tsv を完成に導いてください。"
     gemini_exit_code=$?
     
     # 処理後もタスクが残っているかチェック
